@@ -1,6 +1,6 @@
 // week01-1.cpp SOIT106_ADVANCE_001
-#include <stdio.h>
-int main()
+ #include <stdio.h>
+ int main()
 {
 	int N;
 	scanf("%d", &N);
@@ -8,6 +8,6 @@ int main()
 	while(N>0) { //BO-Pi Fa
 		ans = ans*10 + N%10;
 		N = N / 10;
-	}
+	 }
 	printf("%d+%d=%d\n", b, ans, b+ans);
 }
