@@ -1,16 +1,16 @@
-// week04-1.cpp ¾Ç²ß­pµe Basic ²Ä6ÃD
-// LeetCode 283. Move Zeroes §â0²¾¨ì°}¦Cªº¥kÃä
-// ´N¬O§âºñ¦âªº¼Æ¦r, ²¾¨ì¥ªÃä (³Ñ¤U¸É0) ÃD¥Ø·|¦Û¤vÀË¬d nums °}¦C
+// week04-1.cpp å­¸ç¿’è¨ˆç•« Basic ç¬¬6é¡Œ
+// LeetCode 283. Move Zeroes æŠŠ0ç§»åˆ°é™£åˆ—çš„å³é‚Š
+// å°±æ˜¯æŠŠç¶ è‰²çš„æ•¸å­—, ç§»åˆ°å·¦é‚Š (å‰©ä¸‹è£œ0) é¡Œç›®æœƒè‡ªå·±æª¢æŸ¥ nums é™£åˆ—
 class Solution {
 public:
     void moveZeroes(vector<int>& nums) {
-        int k = 0; // §â¤£¬O0ªº¼Æ, ²¾¨ì nums[k]
+        int k = 0; //   æŠŠä¸æ˜¯0çš„æ•¸, ç§»åˆ° nums[k]
         for (int i=0; i < nums.size() ; i++) {
-            if (nums[i] != 0) { // ¤£µ¥©ó0ªº¼Æ
+            if (nums[i] != 0) { //   ä¸ç­‰æ–¼0çš„æ•¸
                 nums[k] = nums[i];
                 k++;
             }
-        } // ²¾°Ê§¹«á, ¥kÃä·|¦³´İ¯dªº0
+        } // ç§»å‹•å®Œå¾Œ,  å³é‚Šæœƒæœ‰æ®˜ç•™çš„0
         for (int i=k; i < nums.size(); i++) {
             nums[i] = 0;
         }
