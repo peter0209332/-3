@@ -1,11 +1,11 @@
-/// week02-2.cpp ­n¨Ï¥Î¡u©R¦WªÅ¶¡¡v
+/// week02-2.cpp è¦ä½¿ç”¨ã€Œå‘½åç©ºé–“ã€
 #include <iostream>
 #include <string>
-using namespace std; /// ¨Ï¥Î std¡u©R¦WªÅ¶¡¡v
+using namespace std; ///  ä½¿ç”¨ std ã€Œå‘½åç©ºé–“ã€
 int main()
 {
-    cout << "½Ğ°İ§A¥s¬Æ»ò¦W¦r°Ú?";
-    string name; ///«Å§i¦r¦ê name
-    cin >> name; ///¤W¶g±Ğ cin­ì¨Óªø³o¼Ë
-    cout << name << "§A¦n,¤µ¤Ñ±Ğ¡u©R¦WªÅ¶¡¡v®@!";
+    cout << "è«‹å•ä½ å«ç”šéº¼åå­—å•Š?";
+    string name; ///å®£å‘Šå­—ä¸² name
+    cin >> name; ///ä¸Šé€±æ•™ cinåŸä¾†é•·é€™æ¨£
+    cout << name << "ä½ å¥½,ä»Šå¤©æ•™ã€Œå‘½åç©ºé–“ã€å“¦!";
 }
