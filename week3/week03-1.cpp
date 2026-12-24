@@ -1,17 +1,17 @@
-// week03-1.cpp ¨C¤é¬D¾ÔÃD 2026-09-24
+// week03-1.cpp æ¯æ—¥æŒ‘æˆ°é¡Œ 2026-09-24
 // LeetCode 3550. Smallest Index With Dight Sum Equal to Index
 class Solution {
 public:
     int smallestIndex(vector<int>& nums) {
-        // §â nums[i] ¨C­Ó¦ì¼Æ¥[°_¨Ó, ¬O§_ == i
-        for(int i = 0; i < nums.size(); i++) {// °}¦C³v¤@ÀË¬d
-            int total = 0; // §ânums[i] ¨C­Ó¦ì¼Æ¥[°_¨Ó
-            while(nums[i] > 0) { // ­é¥Öªk
+        // æŠŠ nums[i] æ¯å€‹ä½æ•¸åŠ èµ·ä¾†, æ˜¯å¦ == i
+        for(int i = 0; i < nums.size(); i++) { // é™£åˆ—é€ä¸€æª¢æŸ¥
+            int total = 0; // æŠŠnums[i] æ¯å€‹ä½æ•¸åŠ èµ·ä¾†
+            while(nums[i] > 0) { // å‰çš®æ³•
                 total += nums[i] % 10;
                 nums[i] = nums[i] / 10;
             }
             if(total == i) return i;
         }
-        return -1; // ¤£¬O, ´N-1
+        return -1; // ä¸æ˜¯, å°±-1
     }
 };
