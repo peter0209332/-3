@@ -1,19 +1,19 @@
-/// week03-3.cpp ¤µ¤Ñªº¥DÃD C++°}¦C
+/// week03-3.cpp ä»Šå¤©çš„ä¸»é¡Œ C++é™£åˆ—
 #include <iostream>
-#include <vector> /// ¥»¶g¥DÃD vector °}¦C
+#include <vector> /// æœ¬é€±ä¸»é¡Œ vector é™£åˆ—
 using namespace std;
 
 int main()
 {
-    vector<int> a; /// C++ ¦ùÁY¦Û¦pªº°}¦C ªº«Å§i
-    a.push_back(99); /// §â99¶ë¨ì°}¦C«á­±
-    a.push_back(88); /// §â88¶ë¨ì°}¦C«á­±
-    a.push_back(77); /// §â77¶ë¨ì°}¦C«á­±
+    vector<int> a; /// C++ ä¼¸ç¸®è‡ªå¦‚çš„é™£åˆ— çš„å®£å‘Š
+    a.push_back(99); ///   æŠŠ99å¡åˆ°é™£åˆ—å¾Œé¢
+    a.push_back(88); ///   æŠŠ88å¡åˆ°é™£åˆ—å¾Œé¢
+    a.push_back(77); ///   æŠŠ77å¡åˆ°é™£åˆ—å¾Œé¢
     for(int i=0; i<a.size(); i++) cout << a[i] << " ";
     cout << "\n";
 
-    a.push_back(88); /// §â88¶ë¨ì°}¦C«á­±
-    a.push_back(77); /// §â77¶ë¨ì°}¦C«á­±
+    a.push_back(88); /// æŠŠ88å¡åˆ°é™£åˆ—å¾Œé¢
+    a.push_back(77); /// æŠŠ77å¡åˆ°é™£åˆ—å¾Œé¢
     for(int i=0; i<a.size(); i++) cout << a[i] << " ";
     cout << "\n";
 }
