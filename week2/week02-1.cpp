@@ -1,13 +1,13 @@
-/// week02-1.cpp ¤µ¤Ñªº¥DÃD c++ string ¦r¦ê
-/// File-Save As ­n¦Û¤v¿é¤J°ÆÀÉ¦W .cpp
-#include <iostream> ///¤W¶g±Ğªº
-#include <string> ///²Ä02¶g±Ğªº
-///²{¦b¬O¦r¯S§O¦hªºª©¥»
+/// week02-1.cpp ä»Šå¤©çš„ä¸»é¡Œ c++ string å­—ä¸²
+/// File-Save As è¦è‡ªå·±è¼¸å…¥å‰¯æª”å .cpp
+#include <iostream> /// ä¸Šé€±æ•™çš„
+#include <string> /// ç¬¬02é€±æ•™çš„
+///ç¾åœ¨æ˜¯å­—ç‰¹åˆ¥å¤šçš„ç‰ˆæœ¬
 int main()
 {
-    std::cout << "½Ğ°İ§A¥s¬Æ»ò¦W¦r°Ú?";
-    std::string name; ///«Å§i¦r¦ê name
-    std::cin >> name; ///¤W¶g±Ğ cin­ì¨Óªø³o¼Ë
-    std::cout << name << "§A¦n,¤µ¤Ñ±Ğ¦r¦ê®@!";
+    std::cout << "è«‹å•ä½ å«ç”šéº¼åå­—å•Š?";
+    std::string name; ///å®£å‘Šå­—ä¸² name
+    std::cin >> name; ///ä¸Šé€±æ•™ cinåŸä¾†é•·é€™æ¨£
+    std::cout << name << "ä½ å¥½,ä»Šå¤©æ•™å­—ä¸²å“¦!";
 
 }
