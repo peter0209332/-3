@@ -1,4 +1,4 @@
-// week02-3.cpp ¾Ç²ß­pµe²Ä1ÃD
+// week02-3.cpp å­¸ç¿’è¨ˆç•«ç¬¬1é¡Œ
 //LeetCode 1768. Merge Strings Alternately
 class Solution {
 public:
@@ -9,6 +9,6 @@ public:
             if  (i<N1) ans += word1[i];
             if  (i<N2) ans += word2[i];
         }
-        return ans; // §âµª®×°e¥X¥h
+        return ans; // æŠŠç­”æ¡ˆ é€å‡ºåŽ»
     }
 };
